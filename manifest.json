@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Reading and hoppy",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "my hoppy",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "test-app"
+}
